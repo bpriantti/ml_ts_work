@@ -2,7 +2,7 @@
   <table style="border: 1px solid black;">
     <tr>
       <td style="padding: 0;">
-        <img src="./images/image_cover.jpeg" width="100%" style="display:block;">
+        <img src="./images/readme_cover.png" width="100%" style="display:block;">
       </td>
     </tr>
   </table>
