@@ -1,0 +1,17 @@
+{
+    "execution_time_seconds": 44.15,
+    "dataset_path": "/home/bruno/Estudos/mestrado_ICMC /primeiro_semestre/aprendizado_de_maquina_para_s\u00e9ries_temporais/ml_ts_work/datasets/3.O20-G/O20/Actual Generation per Production Type/CTY_O20",
+    "events_path": "datasets/events.csv",
+    "config": {
+        "scope": "top10",
+        "frequency": "monthly",
+        "corr_window": 12,
+        "corr_step": 1,
+        "corr_threshold": 0.6,
+        "mp_window": 24,
+        "mp_top_k": 5,
+        "mp_exclusion": 6,
+        "decay_months": 1,
+        "tolerance_months": 2
+    }
+}

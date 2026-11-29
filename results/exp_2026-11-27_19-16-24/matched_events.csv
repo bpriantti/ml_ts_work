@@ -1,0 +1,30 @@
+event_date,event,category,matched,anomaly_metrics
+2015-07-01,Greek Crisis,geopolitics,False,
+2016-06-01,Brexit,geopolitics,False,
+2018-07-01,Drought and Heatwave,climate,True,"modularity, assortativity, , clustering, n_components, max_degree"
+2018-09-01,CO2 Crisis,market,True,", clustering, n_components, max_degree"
+2019-01-01,German Nuclear Phase-out (1),infrastructure,True,"n_components, "
+2019-06-01,Record Heatwave,climate,True,"max_degree, , modularity"
+2019-06-01,Clean Energy Package,policy,True,"max_degree, , modularity"
+2020-01-01,Brexit Formalized,geopolitics,True,"n_components, , assortativity, transitivity"
+2020-03-01,COVID-19,health,True,"assortativity, transitivity, "
+2020-04-01,Negative Oil Prices,market,True,"transitivity, , max_degree"
+2020-09-01,55% Renewable Energy Target,policy,True,", assortativity, density, avg_degree"
+2021-01-01,Biden Rejoins the Paris Agreement,geopolitics,True,
+2021-01-01,German Nuclear Phase-out (2),infrastructure,True,
+2021-07-01,Germany/Belgium Floods,climate,False,
+2021-09-01,Gas Crisis,market,False,
+2021-10-01,Global Energy Crisis,market,False,
+2022-02-01,Invasion of Ukraine,geopolitics,True,"modularity, "
+2022-04-01,French Nuclear Power Issues,infrastructure,True,
+2022-05-01,REPowerEU,policy,True,max_degree
+2022-06-01,Extreme Drought,climate,True,"max_degree, "
+2022-08-01,Gas Prices Reach €300/MWh,market,True,"max_degree, "
+2022-09-01,Nord Stream Sabotage,geopolitics,True,"max_degree, , transitivity, avg_degree, modularity, clustering, density, assortativity"
+2022-12-01,Gas Price Cap,market,True,"transitivity, avg_degree, modularity, clustering, density, assortativity, , n_components"
+2023-04-01,German Nuclear Phase-out (3),infrastructure,True,", transitivity, assortativity, avg_degree, density"
+2023-06-01,French Nuclear Recovery,infrastructure,True,"transitivity, assortativity, avg_degree, density, "
+2023-07-01,Hottest July on Record,climate,True,"transitivity, assortativity, avg_degree, density, "
+2023-10-01,Israel-Hamas War,geopolitics,True,"transitivity, clustering"
+2023-10-01,Electricity Market Reform,policy,True,"transitivity, clustering"
+2024-01-01,Mild Winter,climate,True,"transitivity, clustering, , modularity"

@@ -1,0 +1,941 @@
+Country,Variable,Total Timestamps,Valid Timestamps,Valid Percentage,First Valid Timestamp,Last Valid Timestamp
+CTA AL,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AL,Wind Onshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA AT,Biomass  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Fossil Brown coal/Lignite  - Actual Aggregated [MW],333060,0,0.0,,
+CTA AT,Fossil Coal-derived gas  - Actual Aggregated [MW],333060,0,0.0,,
+CTA AT,Fossil Gas  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Fossil Hard coal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Fossil Oil  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Fossil Oil shale  - Actual Aggregated [MW],333060,0,0.0,,
+CTA AT,Fossil Peat  - Actual Aggregated [MW],333060,0,0.0,,
+CTA AT,Geothermal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Hydro Pumped Storage  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Hydro Run-of-river and poundage  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Hydro Water Reservoir  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Marine  - Actual Aggregated [MW],333060,0,0.0,,
+CTA AT,Nuclear  - Actual Aggregated [MW],333060,0,0.0,,
+CTA AT,Other  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Other renewable  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Solar  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Waste  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA AT,Wind Offshore  - Actual Aggregated [MW],333060,0,0.0,,
+CTA AT,Wind Onshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA BA,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,62750,75.36179667327208,2017-02-28 00:00:00,2024-05-28 05:00:00
+CTA BA,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Fossil Hard coal  - Actual Aggregated [MW],83265,38412,46.132228427310395,2017-02-28 00:00:00,2021-07-30 22:00:00
+CTA BA,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Hydro Pumped Storage  - Actual Aggregated [MW],83265,24362,29.2583918813427,2019-06-15 00:00:00,2024-05-28 05:00:00
+CTA BA,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,25993,31.217198102444005,2019-06-15 00:00:00,2024-05-28 05:00:00
+CTA BA,Hydro Water Reservoir  - Actual Aggregated [MW],83265,62750,75.36179667327208,2017-02-28 00:00:00,2024-05-28 05:00:00
+CTA BA,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Other renewable  - Actual Aggregated [MW],83265,12188,14.637602834324145,2022-12-20 00:00:00,2024-05-28 05:00:00
+CTA BA,Solar  - Actual Aggregated [MW],83265,5832,7.004143397586021,2023-09-28 00:00:00,2024-05-28 05:00:00
+CTA BA,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BA,Wind Onshore  - Actual Aggregated [MW],83265,51267,61.570888128265175,2018-07-03 00:00:00,2024-05-28 05:00:00
+CTA BE,Biomass  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,108,0.12970635921455592,2015-01-01 00:00:00,2015-01-05 11:00:00
+CTA BE,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,108,0.12970635921455592,2015-01-01 00:00:00,2015-01-05 11:00:00
+CTA BE,Fossil Gas  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Fossil Hard coal  - Actual Aggregated [MW],83265,38245,45.93166396445085,2015-01-01 00:00:00,2019-08-07 13:00:00
+CTA BE,Fossil Oil  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BE,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BE,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BE,Hydro Pumped Storage  - Actual Aggregated [MW],83265,42466,51.00102083708641,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Hydro Water Reservoir  - Actual Aggregated [MW],83265,108,0.12970635921455592,2015-01-01 00:00:00,2015-01-05 11:00:00
+CTA BE,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BE,Nuclear  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Other  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Other renewable  - Actual Aggregated [MW],83265,108,0.12970635921455592,2015-01-01 00:00:00,2015-01-05 11:00:00
+CTA BE,Solar  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Waste  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Wind Offshore  - Actual Aggregated [MW],83265,75791,91.0238395484297,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BE,Wind Onshore  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BG,Biomass  - Actual Aggregated [MW],83265,83205,99.92794091154747,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BG,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,83181,99.89911727616646,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BG,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Fossil Gas  - Actual Aggregated [MW],83265,65639,78.83144178226146,2016-12-31 22:00:00,2024-06-30 23:00:00
+CTA BG,Fossil Hard coal  - Actual Aggregated [MW],83265,65639,78.83144178226146,2016-12-31 22:00:00,2024-06-30 23:00:00
+CTA BG,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Hydro Pumped Storage  - Actual Aggregated [MW],83265,83032,99.72017053984267,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BG,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,65639,78.83144178226146,2016-12-31 22:00:00,2024-06-30 23:00:00
+CTA BG,Hydro Water Reservoir  - Actual Aggregated [MW],83265,83181,99.89911727616646,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BG,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Nuclear  - Actual Aggregated [MW],83265,83181,99.89911727616646,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BG,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Solar  - Actual Aggregated [MW],83265,83252,99.98438719750196,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA BG,Waste  - Actual Aggregated [MW],83265,65663,78.86026541764247,2016-12-31 22:00:00,2024-06-30 23:00:00
+CTA BG,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA BG,Wind Onshore  - Actual Aggregated [MW],83265,83252,99.98438719750196,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA CH,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Fossil Gas  - Actual Aggregated [MW],83265,6215,7.464120578874677,2015-01-17 00:00:00,2015-10-07 23:00:00
+CTA CH,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Hydro Pumped Storage  - Actual Aggregated [MW],83265,78912,94.77211313276888,2015-07-01 00:00:00,2024-06-30 23:00:00
+CTA CH,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,76176,91.48621869933345,2015-10-13 00:00:00,2024-06-30 23:00:00
+CTA CH,Hydro Water Reservoir  - Actual Aggregated [MW],83265,78912,94.77211313276888,2015-07-01 00:00:00,2024-06-30 23:00:00
+CTA CH,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Nuclear  - Actual Aggregated [MW],83265,78984,94.85858403891191,2015-04-21 00:00:00,2024-06-30 23:00:00
+CTA CH,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Solar  - Actual Aggregated [MW],83265,83232,99.96036750135112,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA CH,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA CH,Wind Onshore  - Actual Aggregated [MW],83265,83232,99.96036750135112,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA CY,Biomass  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Fossil Brown coal/Lignite  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Fossil Coal-derived gas  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Fossil Gas  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Fossil Hard coal  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Fossil Oil  - Actual Aggregated [MW],166530,114827,68.95274124782321,2015-07-24 12:30:00,2022-06-09 11:00:00
+CTA CY,Fossil Oil shale  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Fossil Peat  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Geothermal  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Hydro Pumped Storage  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Hydro Run-of-river and poundage  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Hydro Water Reservoir  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Marine  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Nuclear  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Other  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Other renewable  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Solar  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Waste  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Wind Offshore  - Actual Aggregated [MW],166530,0,0.0,,
+CTA CY,Wind Onshore  - Actual Aggregated [MW],166530,114801,68.93712844532517,2015-07-24 12:30:00,2022-06-09 11:00:00
+CTA CZ,Biomass  - Actual Aggregated [MW],83331,83301,99.96399899197176,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83331,83302,99.96519902557272,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Fossil Coal-derived gas  - Actual Aggregated [MW],83331,83301,99.96399899197176,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Fossil Gas  - Actual Aggregated [MW],83331,83302,99.96519902557272,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Fossil Hard coal  - Actual Aggregated [MW],83331,83302,99.96519902557272,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Fossil Oil  - Actual Aggregated [MW],83331,83286,99.94599848795767,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Fossil Oil shale  - Actual Aggregated [MW],83331,0,0.0,,
+CTA CZ,Fossil Peat  - Actual Aggregated [MW],83331,0,0.0,,
+CTA CZ,Geothermal  - Actual Aggregated [MW],83331,0,0.0,,
+CTA CZ,Hydro Pumped Storage  - Actual Aggregated [MW],83331,83312,99.97719936158212,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83331,83299,99.96159892476989,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Hydro Water Reservoir  - Actual Aggregated [MW],83331,83301,99.96399899197176,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Marine  - Actual Aggregated [MW],83331,0,0.0,,
+CTA CZ,Nuclear  - Actual Aggregated [MW],83331,83302,99.96519902557272,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Other  - Actual Aggregated [MW],83331,83292,99.95319868956331,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Other renewable  - Actual Aggregated [MW],83331,83301,99.96399899197176,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Solar  - Actual Aggregated [MW],83331,83283,99.94239838715484,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Waste  - Actual Aggregated [MW],83331,83290,99.95079862236142,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA CZ,Wind Offshore  - Actual Aggregated [MW],83331,0,0.0,,
+CTA CZ,Wind Onshore  - Actual Aggregated [MW],83331,83301,99.96399899197176,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Biomass  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Fossil Brown coal/Lignite  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Fossil Coal-derived gas  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(50Hertz),Fossil Gas  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Fossil Hard coal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Fossil Oil  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Fossil Oil shale  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(50Hertz),Fossil Peat  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(50Hertz),Geothermal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Hydro Pumped Storage  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Hydro Run-of-river and poundage  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Hydro Water Reservoir  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(50Hertz),Marine  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(50Hertz),Nuclear  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(50Hertz),Other  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Other renewable  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Solar  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Waste  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Wind Offshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(50Hertz),Wind Onshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Biomass  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Fossil Brown coal/Lignite  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Fossil Coal-derived gas  - Actual Aggregated [MW],333060,161213,48.40359094457455,2015-01-01 00:00:00,2019-08-07 08:00:00
+CTA DE(Amprion),Fossil Gas  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Fossil Hard coal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Fossil Oil  - Actual Aggregated [MW],333060,227804,68.39728577433496,2018-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Fossil Oil shale  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(Amprion),Fossil Peat  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(Amprion),Geothermal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Hydro Pumped Storage  - Actual Aggregated [MW],333060,332636,99.87269561040053,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Hydro Run-of-river and poundage  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Hydro Water Reservoir  - Actual Aggregated [MW],333060,136512,40.987209511799676,2015-12-11 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Marine  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(Amprion),Nuclear  - Actual Aggregated [MW],333060,290588,87.24794331351708,2015-01-01 00:00:00,2023-04-15 23:45:00
+CTA DE(Amprion),Other  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Other renewable  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Solar  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Waste  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(Amprion),Wind Offshore  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(Amprion),Wind Onshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Biomass  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Fossil Brown coal/Lignite  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Fossil Coal-derived gas  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TenneT GER),Fossil Gas  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Fossil Hard coal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Fossil Oil  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Fossil Oil shale  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TenneT GER),Fossil Peat  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TenneT GER),Geothermal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Hydro Pumped Storage  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Hydro Run-of-river and poundage  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Hydro Water Reservoir  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Marine  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TenneT GER),Nuclear  - Actual Aggregated [MW],333060,290588,87.24794331351708,2015-01-01 00:00:00,2023-04-15 23:45:00
+CTA DE(TenneT GER),Other  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Other renewable  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Solar  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Waste  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Wind Offshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TenneT GER),Wind Onshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Biomass  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Fossil Brown coal/Lignite  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TransnetBW),Fossil Coal-derived gas  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TransnetBW),Fossil Gas  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Fossil Hard coal  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Fossil Oil  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Fossil Oil shale  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TransnetBW),Fossil Peat  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TransnetBW),Geothermal  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TransnetBW),Hydro Pumped Storage  - Actual Aggregated [MW],333060,332951,99.96727316399448,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Hydro Run-of-river and poundage  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Hydro Water Reservoir  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Marine  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TransnetBW),Nuclear  - Actual Aggregated [MW],333060,290588,87.24794331351708,2015-01-01 00:00:00,2023-04-15 23:45:00
+CTA DE(TransnetBW),Other  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Other renewable  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Solar  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Waste  - Actual Aggregated [MW],333060,331292,99.46916471506636,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DE(TransnetBW),Wind Offshore  - Actual Aggregated [MW],333060,0,0.0,,
+CTA DE(TransnetBW),Wind Onshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA DK,Biomass  - Actual Aggregated [MW],83265,83247,99.97838227346423,2015-01-01 01:00:00,2024-06-30 23:00:00
+CTA DK,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Fossil Gas  - Actual Aggregated [MW],83265,83246,99.97718128865671,2015-01-01 01:00:00,2024-06-30 23:00:00
+CTA DK,Fossil Hard coal  - Actual Aggregated [MW],83265,83248,99.97958325827179,2015-01-01 01:00:00,2024-06-30 23:00:00
+CTA DK,Fossil Oil  - Actual Aggregated [MW],83265,83247,99.97838227346423,2015-01-01 01:00:00,2024-06-30 23:00:00
+CTA DK,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA DK,Solar  - Actual Aggregated [MW],83265,83252,99.98438719750196,2015-01-01 01:00:00,2024-06-30 23:00:00
+CTA DK,Waste  - Actual Aggregated [MW],83265,83247,99.97838227346423,2015-01-01 01:00:00,2024-06-30 23:00:00
+CTA DK,Wind Offshore  - Actual Aggregated [MW],83265,83252,99.98438719750196,2015-01-01 01:00:00,2024-06-30 23:00:00
+CTA DK,Wind Onshore  - Actual Aggregated [MW],83265,83253,99.9855881823095,2015-01-01 01:00:00,2024-06-30 23:00:00
+CTA EE,Biomass  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Fossil Gas  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Fossil Oil shale  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Fossil Peat  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Other  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Other renewable  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Solar  - Actual Aggregated [MW],83265,82977,99.65411637542785,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Waste  - Actual Aggregated [MW],83265,82970,99.64570948177506,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA EE,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA EE,Wind Onshore  - Actual Aggregated [MW],83265,82973,99.64931243619768,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA ES,Biomass  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Fossil Brown coal/Lignite  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Fossil Coal-derived gas  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Fossil Gas  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Fossil Hard coal  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Fossil Oil  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Fossil Oil shale  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Fossil Peat  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Geothermal  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Hydro Pumped Storage  - Actual Aggregated [MW],138705,54426,39.23867200173029,2022-08-06 01:45:00,2024-06-30 23:45:00
+CTA ES,Hydro Run-of-river and poundage  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Hydro Water Reservoir  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Marine  - Actual Aggregated [MW],138705,138661,99.9682780000721,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Nuclear  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Other  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Other renewable  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Solar  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Waste  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Wind Offshore  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA ES,Wind Onshore  - Actual Aggregated [MW],138705,138662,99.96899895461591,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Biomass  - Actual Aggregated [MW],112566,112494,99.93603752465219,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Fossil Brown coal/Lignite  - Actual Aggregated [MW],112566,0,0.0,,
+CTA FI,Fossil Coal-derived gas  - Actual Aggregated [MW],112566,0,0.0,,
+CTA FI,Fossil Gas  - Actual Aggregated [MW],112566,112493,99.93514915693905,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Fossil Hard coal  - Actual Aggregated [MW],112566,112494,99.93603752465219,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Fossil Oil  - Actual Aggregated [MW],112566,112491,99.93337242151271,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Fossil Oil shale  - Actual Aggregated [MW],112566,0,0.0,,
+CTA FI,Fossil Peat  - Actual Aggregated [MW],112566,112494,99.93603752465219,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Geothermal  - Actual Aggregated [MW],112566,0,0.0,,
+CTA FI,Hydro Pumped Storage  - Actual Aggregated [MW],112566,0,0.0,,
+CTA FI,Hydro Run-of-river and poundage  - Actual Aggregated [MW],112566,112493,99.93514915693905,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Hydro Water Reservoir  - Actual Aggregated [MW],112566,0,0.0,,
+CTA FI,Marine  - Actual Aggregated [MW],112566,0,0.0,,
+CTA FI,Nuclear  - Actual Aggregated [MW],112566,112497,99.9387026277917,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Other  - Actual Aggregated [MW],112566,112492,99.93426078922589,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Other renewable  - Actual Aggregated [MW],112566,112493,99.93514915693905,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Solar  - Actual Aggregated [MW],112566,42426,37.68988859868877,2022-12-31 23:00:00,2024-06-30 23:45:00
+CTA FI,Waste  - Actual Aggregated [MW],112566,112493,99.93514915693905,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FI,Wind Offshore  - Actual Aggregated [MW],112566,0,0.0,,
+CTA FI,Wind Onshore  - Actual Aggregated [MW],112566,112496,99.93781426007853,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA FR,Biomass  - Actual Aggregated [MW],83265,83224,99.95075962289077,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA FR,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA FR,Fossil Gas  - Actual Aggregated [MW],83265,83224,99.95075962289077,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Fossil Hard coal  - Actual Aggregated [MW],83265,79239,95.16483516483515,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Fossil Oil  - Actual Aggregated [MW],83265,83223,99.94955863808322,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA FR,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA FR,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA FR,Hydro Pumped Storage  - Actual Aggregated [MW],83265,46128,55.399027202305895,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,83221,99.94715666846814,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Hydro Water Reservoir  - Actual Aggregated [MW],83265,83009,99.6925478892692,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA FR,Nuclear  - Actual Aggregated [MW],83265,83223,99.94955863808322,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA FR,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA FR,Solar  - Actual Aggregated [MW],83265,83233,99.96156848615865,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Waste  - Actual Aggregated [MW],83265,83224,99.95075962289077,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Wind Offshore  - Actual Aggregated [MW],83265,9085,10.910946976520746,2023-06-01 00:00:00,2024-06-30 23:00:00
+CTA FR,Wind Onshore  - Actual Aggregated [MW],83265,83223,99.94955863808322,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA GB,Biomass  - Actual Aggregated [MW],166530,66780,40.10088272383354,2017-08-18 13:00:00,2021-06-14 10:30:00
+CTA GB,Fossil Brown coal/Lignite  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Fossil Coal-derived gas  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Fossil Gas  - Actual Aggregated [MW],166530,112426,67.51095898636882,2015-01-05 01:00:00,2021-06-14 10:30:00
+CTA GB,Fossil Hard coal  - Actual Aggregated [MW],166530,112426,67.51095898636882,2015-01-05 01:00:00,2021-06-14 10:30:00
+CTA GB,Fossil Oil  - Actual Aggregated [MW],166530,112426,67.51095898636882,2015-01-05 01:00:00,2021-06-14 10:30:00
+CTA GB,Fossil Oil shale  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Fossil Peat  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Geothermal  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Hydro Pumped Storage  - Actual Aggregated [MW],166530,112426,67.51095898636882,2015-01-05 01:00:00,2021-06-14 10:30:00
+CTA GB,Hydro Run-of-river and poundage  - Actual Aggregated [MW],166530,112426,67.51095898636882,2015-01-05 01:00:00,2021-06-14 10:30:00
+CTA GB,Hydro Water Reservoir  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Marine  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Nuclear  - Actual Aggregated [MW],166530,112426,67.51095898636882,2015-01-05 01:00:00,2021-06-14 10:30:00
+CTA GB,Other  - Actual Aggregated [MW],166530,112618,67.62625352789287,2015-01-01 00:00:00,2021-06-14 10:30:00
+CTA GB,Other renewable  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Solar  - Actual Aggregated [MW],166530,112918,67.80640124902419,2015-01-01 00:00:00,2021-06-14 10:30:00
+CTA GB,Waste  - Actual Aggregated [MW],166530,0,0.0,,
+CTA GB,Wind Offshore  - Actual Aggregated [MW],166530,112918,67.80640124902419,2015-01-01 00:00:00,2021-06-14 10:30:00
+CTA GB,Wind Onshore  - Actual Aggregated [MW],166530,112918,67.80640124902419,2015-01-01 00:00:00,2021-06-14 10:30:00
+CTA GE,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Fossil Gas  - Actual Aggregated [MW],83265,21694,26.054164414820153,2021-12-19 21:00:00,2024-06-30 23:00:00
+CTA GE,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,21694,26.054164414820153,2021-12-19 21:00:00,2024-06-30 23:00:00
+CTA GE,Hydro Water Reservoir  - Actual Aggregated [MW],83265,21694,26.054164414820153,2021-12-19 21:00:00,2024-06-30 23:00:00
+CTA GE,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GE,Wind Onshore  - Actual Aggregated [MW],83265,21694,26.054164414820153,2021-12-19 21:00:00,2024-06-30 23:00:00
+CTA GR,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,82903,99.56524349966973,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA GR,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Fossil Gas  - Actual Aggregated [MW],83265,83195,99.91593106347206,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA GR,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Fossil Oil  - Actual Aggregated [MW],83265,83195,99.91593106347206,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA GR,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Hydro Pumped Storage  - Actual Aggregated [MW],83265,83165,99.87990151924578,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA GR,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Hydro Water Reservoir  - Actual Aggregated [MW],83265,83195,99.91593106347206,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA GR,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Solar  - Actual Aggregated [MW],83265,83184,99.90272023058908,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA GR,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA GR,Wind Onshore  - Actual Aggregated [MW],83265,83184,99.90272023058908,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA HR,Biomass  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Fossil Brown coal/Lignite  - Actual Aggregated [MW],98670,0,0.0,,
+CTA HR,Fossil Coal-derived gas  - Actual Aggregated [MW],98670,0,0.0,,
+CTA HR,Fossil Gas  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Fossil Hard coal  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Fossil Oil  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Fossil Oil shale  - Actual Aggregated [MW],98670,0,0.0,,
+CTA HR,Fossil Peat  - Actual Aggregated [MW],98670,0,0.0,,
+CTA HR,Geothermal  - Actual Aggregated [MW],98670,62374,63.214756258234516,2019-02-01 00:00:00,2024-06-26 20:45:00
+CTA HR,Hydro Pumped Storage  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Hydro Run-of-river and poundage  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Hydro Water Reservoir  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Marine  - Actual Aggregated [MW],98670,0,0.0,,
+CTA HR,Nuclear  - Actual Aggregated [MW],98670,0,0.0,,
+CTA HR,Other  - Actual Aggregated [MW],98670,0,0.0,,
+CTA HR,Other renewable  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Solar  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HR,Waste  - Actual Aggregated [MW],98670,58647,59.437519002736394,2019-07-26 00:00:00,2024-06-30 23:45:00
+CTA HR,Wind Offshore  - Actual Aggregated [MW],98670,0,0.0,,
+CTA HR,Wind Onshore  - Actual Aggregated [MW],98670,63590,64.44714705584272,2019-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Biomass  - Actual Aggregated [MW],333060,332805,99.92343721851918,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Fossil Brown coal/Lignite  - Actual Aggregated [MW],333060,332806,99.92373746472107,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Fossil Coal-derived gas  - Actual Aggregated [MW],333060,0,0.0,,
+CTA HU,Fossil Gas  - Actual Aggregated [MW],333060,332805,99.92343721851918,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Fossil Hard coal  - Actual Aggregated [MW],333060,125775,37.76346604215456,2020-09-14 00:00:00,2024-06-30 23:45:00
+CTA HU,Fossil Oil  - Actual Aggregated [MW],333060,189169,56.797273764486874,2015-01-02 17:45:00,2024-06-30 23:45:00
+CTA HU,Fossil Oil shale  - Actual Aggregated [MW],333060,0,0.0,,
+CTA HU,Fossil Peat  - Actual Aggregated [MW],333060,0,0.0,,
+CTA HU,Geothermal  - Actual Aggregated [MW],333060,133045,39.94625592986249,2020-09-14 00:00:00,2024-06-30 23:45:00
+CTA HU,Hydro Pumped Storage  - Actual Aggregated [MW],333060,0,0.0,,
+CTA HU,Hydro Run-of-river and poundage  - Actual Aggregated [MW],333060,332805,99.92343721851918,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Hydro Water Reservoir  - Actual Aggregated [MW],333060,331174,99.43373566324387,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Marine  - Actual Aggregated [MW],333060,0,0.0,,
+CTA HU,Nuclear  - Actual Aggregated [MW],333060,332998,99.98138473548309,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Other  - Actual Aggregated [MW],333060,332806,99.92373746472107,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Other renewable  - Actual Aggregated [MW],333060,332801,99.92223623371164,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Solar  - Actual Aggregated [MW],333060,167328,50.23959646910466,2019-09-23 00:00:00,2024-06-30 23:45:00
+CTA HU,Waste  - Actual Aggregated [MW],333060,332800,99.92193598750976,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA HU,Wind Offshore  - Actual Aggregated [MW],333060,0,0.0,,
+CTA HU,Wind Onshore  - Actual Aggregated [MW],333060,321674,96.58139674533118,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA IE,Biomass  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Fossil Brown coal/Lignite  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Fossil Coal-derived gas  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Fossil Gas  - Actual Aggregated [MW],166530,159518,95.7893472647571,2015-01-01 01:00:00,2024-06-30 23:30:00
+CTA IE,Fossil Hard coal  - Actual Aggregated [MW],166530,159518,95.7893472647571,2015-01-01 01:00:00,2024-06-30 23:30:00
+CTA IE,Fossil Oil  - Actual Aggregated [MW],166530,159518,95.7893472647571,2015-01-01 01:00:00,2024-06-30 23:30:00
+CTA IE,Fossil Oil shale  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Fossil Peat  - Actual Aggregated [MW],166530,159518,95.7893472647571,2015-01-01 01:00:00,2024-06-30 23:30:00
+CTA IE,Geothermal  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Hydro Pumped Storage  - Actual Aggregated [MW],166530,159518,95.7893472647571,2015-01-01 01:00:00,2024-06-30 23:30:00
+CTA IE,Hydro Run-of-river and poundage  - Actual Aggregated [MW],166530,159518,95.7893472647571,2015-01-01 01:00:00,2024-06-30 23:30:00
+CTA IE,Hydro Water Reservoir  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Marine  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Nuclear  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Other  - Actual Aggregated [MW],166530,159518,95.7893472647571,2015-01-01 01:00:00,2024-06-30 23:30:00
+CTA IE,Other renewable  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Solar  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Waste  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Wind Offshore  - Actual Aggregated [MW],166530,0,0.0,,
+CTA IE,Wind Onshore  - Actual Aggregated [MW],166530,159504,95.78094037110431,2015-01-01 01:00:00,2024-06-30 23:30:00
+CTA IT,Biomass  - Actual Aggregated [MW],83265,83014,99.6985528133069,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA IT,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,75841,91.08388878880682,2015-10-05 00:00:00,2024-06-23 00:00:00
+CTA IT,Fossil Gas  - Actual Aggregated [MW],83265,82869,99.5244100162133,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Fossil Hard coal  - Actual Aggregated [MW],83265,82894,99.55443463640185,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Fossil Oil  - Actual Aggregated [MW],83265,80902,97.16207289977781,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA IT,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA IT,Geothermal  - Actual Aggregated [MW],83265,83014,99.6985528133069,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Hydro Pumped Storage  - Actual Aggregated [MW],83265,80678,96.89305230288838,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,83014,99.6985528133069,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Hydro Water Reservoir  - Actual Aggregated [MW],83265,80902,97.16207289977781,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA IT,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA IT,Other  - Actual Aggregated [MW],83265,80638,96.84501291058668,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA IT,Solar  - Actual Aggregated [MW],83265,83014,99.6985528133069,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Waste  - Actual Aggregated [MW],83265,83014,99.6985528133069,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA IT,Wind Offshore  - Actual Aggregated [MW],83265,18193,21.849516603614962,2022-05-27 00:00:00,2024-06-23 00:00:00
+CTA IT,Wind Onshore  - Actual Aggregated [MW],83265,83014,99.6985528133069,2015-01-02 00:00:00,2024-06-23 00:00:00
+CTA LT,Biomass  - Actual Aggregated [MW],83265,82303,98.84465261514443,2015-01-04 17:00:00,2024-06-30 23:00:00
+CTA LT,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Fossil Gas  - Actual Aggregated [MW],83265,82302,98.84345163033687,2015-01-04 17:00:00,2024-06-30 23:00:00
+CTA LT,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Fossil Oil  - Actual Aggregated [MW],83265,25351,30.446165856001922,2015-01-04 17:00:00,2017-12-29 08:00:00
+CTA LT,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Hydro Pumped Storage  - Actual Aggregated [MW],83265,82302,98.84345163033687,2015-01-04 17:00:00,2024-06-30 23:00:00
+CTA LT,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,82303,98.84465261514443,2015-01-04 17:00:00,2024-06-30 23:00:00
+CTA LT,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Other  - Actual Aggregated [MW],83265,82302,98.84345163033687,2015-01-04 17:00:00,2024-06-30 23:00:00
+CTA LT,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Solar  - Actual Aggregated [MW],83265,82303,98.84465261514443,2015-01-04 17:00:00,2024-06-30 23:00:00
+CTA LT,Waste  - Actual Aggregated [MW],83265,82303,98.84465261514443,2015-01-04 17:00:00,2024-06-30 23:00:00
+CTA LT,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LT,Wind Onshore  - Actual Aggregated [MW],83265,82302,98.84345163033687,2015-01-04 17:00:00,2024-06-30 23:00:00
+CTA LU,Biomass  - Actual Aggregated [MW],333060,333012,99.9855881823095,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA LU,Fossil Brown coal/Lignite  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Fossil Coal-derived gas  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Fossil Gas  - Actual Aggregated [MW],333060,333012,99.9855881823095,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA LU,Fossil Hard coal  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Fossil Oil  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Fossil Oil shale  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Fossil Peat  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Geothermal  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Hydro Pumped Storage  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Hydro Run-of-river and poundage  - Actual Aggregated [MW],333060,333012,99.9855881823095,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA LU,Hydro Water Reservoir  - Actual Aggregated [MW],333060,333012,99.9855881823095,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA LU,Marine  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Nuclear  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Other  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Other renewable  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Solar  - Actual Aggregated [MW],333060,333012,99.9855881823095,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA LU,Waste  - Actual Aggregated [MW],333060,333012,99.9855881823095,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA LU,Wind Offshore  - Actual Aggregated [MW],333060,0,0.0,,
+CTA LU,Wind Onshore  - Actual Aggregated [MW],333060,333012,99.9855881823095,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA LV,Biomass  - Actual Aggregated [MW],83265,83169,99.88470545847595,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA LV,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Fossil Gas  - Actual Aggregated [MW],83265,83169,99.88470545847595,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA LV,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,81167,97.48033387377649,2015-03-25 14:00:00,2024-06-30 23:00:00
+CTA LV,Hydro Water Reservoir  - Actual Aggregated [MW],83265,2002,2.4043715846994536,2015-01-01 00:00:00,2015-03-25 13:00:00
+CTA LV,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Other  - Actual Aggregated [MW],83265,83169,99.88470545847595,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA LV,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Solar  - Actual Aggregated [MW],83265,4355,5.230288836846214,2023-12-31 23:00:00,2024-06-30 23:00:00
+CTA LV,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA LV,Wind Onshore  - Actual Aggregated [MW],83265,83170,99.88590644328349,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA MD,Biomass  - Actual Aggregated [MW],83265,38075,45.72749654716868,2020-01-15 11:00:00,2024-06-15 14:00:00
+CTA MD,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Fossil Gas  - Actual Aggregated [MW],83265,38075,45.72749654716868,2020-01-15 11:00:00,2024-06-15 14:00:00
+CTA MD,Fossil Hard coal  - Actual Aggregated [MW],83265,38075,45.72749654716868,2020-01-15 11:00:00,2024-06-15 14:00:00
+CTA MD,Fossil Oil  - Actual Aggregated [MW],83265,38075,45.72749654716868,2020-01-15 11:00:00,2024-06-15 14:00:00
+CTA MD,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,38075,45.72749654716868,2020-01-15 11:00:00,2024-06-15 14:00:00
+CTA MD,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Solar  - Actual Aggregated [MW],83265,38075,45.72749654716868,2020-01-15 11:00:00,2024-06-15 14:00:00
+CTA MD,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MD,Wind Onshore  - Actual Aggregated [MW],83265,38075,45.72749654716868,2020-01-15 11:00:00,2024-06-15 14:00:00
+CTA ME,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,56475,67.82561700594488,2017-12-15 00:00:00,2024-06-30 23:00:00
+CTA ME,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Fossil Hard coal  - Actual Aggregated [MW],83265,25606,30.75241698192518,2015-01-05 00:00:00,2017-12-11 22:00:00
+CTA ME,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Hydro Water Reservoir  - Actual Aggregated [MW],83265,82081,98.57803398787006,2015-01-05 00:00:00,2024-06-30 23:00:00
+CTA ME,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Other renewable  - Actual Aggregated [MW],83265,40110,48.17150063051702,2017-12-26 00:00:00,2022-12-28 09:00:00
+CTA ME,Solar  - Actual Aggregated [MW],83265,1127,1.353509878100042,2023-11-26 00:00:00,2024-01-11 22:00:00
+CTA ME,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA ME,Wind Onshore  - Actual Aggregated [MW],83265,53323,64.04011289257191,2017-12-26 00:00:00,2024-06-30 23:00:00
+CTA MK,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,71040,85.31796072779679,2016-05-10 00:00:00,2024-06-30 23:00:00
+CTA MK,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Fossil Gas  - Actual Aggregated [MW],83265,69793,83.8203326727917,2016-05-10 00:00:00,2024-06-30 23:00:00
+CTA MK,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Fossil Oil  - Actual Aggregated [MW],83265,69793,83.8203326727917,2016-05-10 00:00:00,2024-06-30 23:00:00
+CTA MK,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,55849,67.07380051642346,2016-05-10 00:00:00,2022-10-05 23:00:00
+CTA MK,Hydro Water Reservoir  - Actual Aggregated [MW],83265,70224,84.33795712484236,2016-05-10 00:00:00,2024-06-30 23:00:00
+CTA MK,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MK,Wind Onshore  - Actual Aggregated [MW],83265,66935,80.38791809283613,2016-05-11 00:00:00,2024-06-30 23:00:00
+CTA MT,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA MT,Wind Onshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NIE,Biomass  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Fossil Brown coal/Lignite  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Fossil Coal-derived gas  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Fossil Gas  - Actual Aggregated [MW],166530,122692,73.67561400348286,2015-01-01 01:00:00,2024-06-18 17:30:00
+CTA NIE,Fossil Hard coal  - Actual Aggregated [MW],166530,122708,73.68522188194319,2015-01-01 01:00:00,2024-06-18 17:30:00
+CTA NIE,Fossil Oil  - Actual Aggregated [MW],166530,122708,73.68522188194319,2015-01-01 01:00:00,2024-06-18 17:30:00
+CTA NIE,Fossil Oil shale  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Fossil Peat  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Geothermal  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Hydro Pumped Storage  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Hydro Run-of-river and poundage  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Hydro Water Reservoir  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Marine  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Nuclear  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Other  - Actual Aggregated [MW],166530,123222,73.99387497748154,2015-01-01 01:00:00,2024-06-18 14:30:00
+CTA NIE,Other renewable  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Solar  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Waste  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Wind Offshore  - Actual Aggregated [MW],166530,0,0.0,,
+CTA NIE,Wind Onshore  - Actual Aggregated [MW],166530,132858,79.78021978021978,2015-01-01 01:00:00,2024-06-18 17:30:00
+CTA NL,Biomass  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Fossil Brown coal/Lignite  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Fossil Coal-derived gas  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Fossil Gas  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Fossil Hard coal  - Actual Aggregated [MW],333060,333010,99.98498768990572,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Fossil Oil  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Fossil Oil shale  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Fossil Peat  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Geothermal  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Hydro Pumped Storage  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Hydro Run-of-river and poundage  - Actual Aggregated [MW],333060,333010,99.98498768990572,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Hydro Water Reservoir  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Marine  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Nuclear  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Other  - Actual Aggregated [MW],333060,333010,99.98498768990572,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Other renewable  - Actual Aggregated [MW],333060,0,0.0,,
+CTA NL,Solar  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Waste  - Actual Aggregated [MW],333060,333018,99.98738965952082,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Wind Offshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NL,Wind Onshore  - Actual Aggregated [MW],333060,333020,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA NO,Biomass  - Actual Aggregated [MW],83265,23458,28.172701615324563,2021-10-27 13:00:00,2024-06-30 23:00:00
+CTA NO,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Fossil Gas  - Actual Aggregated [MW],83265,83155,99.86789167117036,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA NO,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Hydro Pumped Storage  - Actual Aggregated [MW],83265,35030,42.07049780820273,2020-07-02 00:00:00,2024-06-30 23:00:00
+CTA NO,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,83242,99.97237734942654,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA NO,Hydro Water Reservoir  - Actual Aggregated [MW],83265,83242,99.97237734942654,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA NO,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Other  - Actual Aggregated [MW],83265,83238,99.96757341019637,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA NO,Other renewable  - Actual Aggregated [MW],83265,34965,41.992433795712486,2020-07-02 00:00:00,2024-06-30 23:00:00
+CTA NO,Solar  - Actual Aggregated [MW],83265,1320,1.5852999459556836,2024-05-07 00:00:00,2024-06-30 23:00:00
+CTA NO,Waste  - Actual Aggregated [MW],83265,35031,42.07169879301027,2020-07-02 00:00:00,2024-06-30 23:00:00
+CTA NO,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA NO,Wind Onshore  - Actual Aggregated [MW],83265,83166,99.88110250405332,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PL-CZ,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL-CZ,Wind Onshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PL,Biomass  - Actual Aggregated [MW],84483,84359,99.85322490915331,2015-01-02 00:00:00,2024-06-30 23:45:00
+CTA PL,Fossil Brown coal/Lignite  - Actual Aggregated [MW],84483,84359,99.85322490915331,2015-01-02 00:00:00,2024-06-30 23:45:00
+CTA PL,Fossil Coal-derived gas  - Actual Aggregated [MW],84483,84359,99.85322490915331,2015-01-02 00:00:00,2024-06-30 23:45:00
+CTA PL,Fossil Gas  - Actual Aggregated [MW],84483,84359,99.85322490915331,2015-01-02 00:00:00,2024-06-30 23:45:00
+CTA PL,Fossil Hard coal  - Actual Aggregated [MW],84483,84359,99.85322490915331,2015-01-02 00:00:00,2024-06-30 23:45:00
+CTA PL,Fossil Oil  - Actual Aggregated [MW],84483,79896,94.57050530876035,2015-07-07 00:00:00,2024-06-30 23:45:00
+CTA PL,Fossil Oil shale  - Actual Aggregated [MW],84483,0,0.0,,
+CTA PL,Fossil Peat  - Actual Aggregated [MW],84483,0,0.0,,
+CTA PL,Geothermal  - Actual Aggregated [MW],84483,0,0.0,,
+CTA PL,Hydro Pumped Storage  - Actual Aggregated [MW],84483,84359,99.85322490915331,2015-01-02 00:00:00,2024-06-30 23:45:00
+CTA PL,Hydro Run-of-river and poundage  - Actual Aggregated [MW],84483,84359,99.85322490915331,2015-01-02 00:00:00,2024-06-30 23:45:00
+CTA PL,Hydro Water Reservoir  - Actual Aggregated [MW],84483,84359,99.85322490915331,2015-01-02 00:00:00,2024-06-30 23:45:00
+CTA PL,Marine  - Actual Aggregated [MW],84483,0,0.0,,
+CTA PL,Nuclear  - Actual Aggregated [MW],84483,0,0.0,,
+CTA PL,Other  - Actual Aggregated [MW],84483,1152,1.363587940769149,2024-06-19 00:00:00,2024-06-30 23:45:00
+CTA PL,Other renewable  - Actual Aggregated [MW],84483,0,0.0,,
+CTA PL,Solar  - Actual Aggregated [MW],84483,38160,45.16885053797806,2020-04-10 00:00:00,2024-06-30 23:45:00
+CTA PL,Waste  - Actual Aggregated [MW],84483,0,0.0,,
+CTA PL,Wind Offshore  - Actual Aggregated [MW],84483,0,0.0,,
+CTA PL,Wind Onshore  - Actual Aggregated [MW],84483,84383,99.88163299125267,2015-01-01 00:00:00,2024-06-30 23:45:00
+CTA PT,Biomass  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Fossil Gas  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Fossil Hard coal  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Hydro Pumped Storage  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Hydro Water Reservoir  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Other  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Solar  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA PT,Wind Offshore  - Actual Aggregated [MW],83265,35784,42.97604035308954,2020-06-01 00:00:00,2024-06-30 23:00:00
+CTA PT,Wind Onshore  - Actual Aggregated [MW],83265,83255,99.98799015192458,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA RO,Biomass  - Actual Aggregated [MW],173055,172501,99.67987056138222,2015-01-04 23:00:00,2024-06-30 23:45:00
+CTA RO,Fossil Brown coal/Lignite  - Actual Aggregated [MW],173055,172578,99.72436508624426,2015-01-04 23:00:00,2024-06-30 23:45:00
+CTA RO,Fossil Coal-derived gas  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Fossil Gas  - Actual Aggregated [MW],173055,172501,99.67987056138222,2015-01-04 23:00:00,2024-06-30 23:45:00
+CTA RO,Fossil Hard coal  - Actual Aggregated [MW],173055,172580,99.72552078818873,2015-01-04 23:00:00,2024-06-30 23:45:00
+CTA RO,Fossil Oil  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Fossil Oil shale  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Fossil Peat  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Geothermal  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Hydro Pumped Storage  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Hydro Run-of-river and poundage  - Actual Aggregated [MW],173055,172470,99.66195718124295,2015-01-05 23:00:00,2024-06-30 23:45:00
+CTA RO,Hydro Water Reservoir  - Actual Aggregated [MW],173055,172427,99.63710958943689,2015-01-05 23:00:00,2024-06-30 23:45:00
+CTA RO,Marine  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Nuclear  - Actual Aggregated [MW],173055,172501,99.67987056138222,2015-01-04 23:00:00,2024-06-30 23:45:00
+CTA RO,Other  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Other renewable  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Solar  - Actual Aggregated [MW],173055,172501,99.67987056138222,2015-01-04 23:00:00,2024-06-30 23:45:00
+CTA RO,Waste  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Wind Offshore  - Actual Aggregated [MW],173055,0,0.0,,
+CTA RO,Wind Onshore  - Actual Aggregated [MW],173055,172501,99.67987056138222,2015-01-04 23:00:00,2024-06-30 23:45:00
+CTA RS,Biomass  - Actual Aggregated [MW],83265,65750,78.96475109589863,2016-12-23 00:00:00,2024-06-30 23:00:00
+CTA RS,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,65894,79.1376929081847,2016-12-23 00:00:00,2024-06-30 23:00:00
+CTA RS,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Fossil Gas  - Actual Aggregated [MW],83265,65894,79.1376929081847,2016-12-23 00:00:00,2024-06-30 23:00:00
+CTA RS,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Hydro Pumped Storage  - Actual Aggregated [MW],83265,65894,79.1376929081847,2016-12-23 00:00:00,2024-06-30 23:00:00
+CTA RS,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,65918,79.16651654356572,2016-12-23 00:00:00,2024-06-30 23:00:00
+CTA RS,Hydro Water Reservoir  - Actual Aggregated [MW],83265,65894,79.1376929081847,2016-12-23 00:00:00,2024-06-30 23:00:00
+CTA RS,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Other  - Actual Aggregated [MW],83265,65798,79.02239836666067,2016-12-23 00:00:00,2024-06-30 23:00:00
+CTA RS,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA RS,Wind Onshore  - Actual Aggregated [MW],83265,19883,23.879180928361258,2022-03-23 00:00:00,2024-06-30 23:00:00
+CTA SE,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Fossil Gas  - Actual Aggregated [MW],83265,22294,26.774755299345465,2021-12-15 00:00:00,2024-06-30 23:00:00
+CTA SE,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Hydro Water Reservoir  - Actual Aggregated [MW],83265,83110,99.81384735483097,2015-01-05 00:00:00,2024-06-30 23:00:00
+CTA SE,Marine  - Actual Aggregated [MW],83265,1440,1.729418122860746,2021-12-15 00:00:00,2022-02-13 23:00:00
+CTA SE,Nuclear  - Actual Aggregated [MW],83265,83110,99.81384735483097,2015-01-05 00:00:00,2024-06-30 23:00:00
+CTA SE,Other  - Actual Aggregated [MW],83265,83110,99.81384735483097,2015-01-05 00:00:00,2024-06-30 23:00:00
+CTA SE,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Solar  - Actual Aggregated [MW],83265,22294,26.774755299345465,2021-12-15 00:00:00,2024-06-30 23:00:00
+CTA SE,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SE,Wind Onshore  - Actual Aggregated [MW],83265,83157,99.87029364078545,2015-01-05 00:00:00,2024-06-30 23:00:00
+CTA SI,Biomass  - Actual Aggregated [MW],83265,83204,99.92673992673993,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,83205,99.92794091154747,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Fossil Gas  - Actual Aggregated [MW],83265,83205,99.92794091154747,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Fossil Oil  - Actual Aggregated [MW],83265,83205,99.92794091154747,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Hydro Pumped Storage  - Actual Aggregated [MW],83265,83205,99.92794091154747,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,83205,99.92794091154747,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Nuclear  - Actual Aggregated [MW],83265,83205,99.92794091154747,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Solar  - Actual Aggregated [MW],83265,83237,99.96637242538881,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Waste  - Actual Aggregated [MW],83265,83203,99.92553894193237,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SI,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SI,Wind Onshore  - Actual Aggregated [MW],83265,83202,99.92433795712485,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Biomass  - Actual Aggregated [MW],83265,82666,99.28061010028223,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,82666,99.28061010028223,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SK,Fossil Gas  - Actual Aggregated [MW],83265,82666,99.28061010028223,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Fossil Hard coal  - Actual Aggregated [MW],83265,82666,99.28061010028223,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Fossil Oil  - Actual Aggregated [MW],83265,82665,99.27940911547469,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SK,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SK,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SK,Hydro Pumped Storage  - Actual Aggregated [MW],83265,52750,63.35194859785024,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,82666,99.28061010028223,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Hydro Water Reservoir  - Actual Aggregated [MW],83265,75410,90.56626433675615,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SK,Nuclear  - Actual Aggregated [MW],83265,82666,99.28061010028223,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Other  - Actual Aggregated [MW],83265,82666,99.28061010028223,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Other renewable  - Actual Aggregated [MW],83265,82666,99.28061010028223,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Solar  - Actual Aggregated [MW],83265,82727,99.3538701735423,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA SK,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SK,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA SK,Wind Onshore  - Actual Aggregated [MW],83265,82728,99.35507115834984,2015-01-01 00:00:00,2024-06-30 23:00:00
+CTA TR,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA TR,Wind Onshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Fossil Hard coal  - Actual Aggregated [MW],83265,4145,4.978082027262356,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-BEI,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Hydro Water Reservoir  - Actual Aggregated [MW],83265,4145,4.978082027262356,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-BEI,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Other  - Actual Aggregated [MW],83265,4145,4.978082027262356,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-BEI,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Solar  - Actual Aggregated [MW],83265,4140,4.9720771032246445,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-BEI,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-BEI,Wind Onshore  - Actual Aggregated [MW],83265,4140,4.9720771032246445,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-DobTPP,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Hydro Water Reservoir  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-DobTPP,Wind Onshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Fossil Gas  - Actual Aggregated [MW],83265,4145,4.978082027262356,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-IPS,Fossil Hard coal  - Actual Aggregated [MW],83265,4145,4.978082027262356,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-IPS,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Hydro Pumped Storage  - Actual Aggregated [MW],83265,4145,4.978082027262356,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-IPS,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Hydro Water Reservoir  - Actual Aggregated [MW],83265,4145,4.978082027262356,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-IPS,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Nuclear  - Actual Aggregated [MW],83265,4145,4.978082027262356,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-IPS,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Solar  - Actual Aggregated [MW],83265,4140,4.9720771032246445,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA UA-IPS,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA UA-IPS,Wind Onshore  - Actual Aggregated [MW],83265,4140,4.9720771032246445,2021-09-01 13:00:00,2022-02-25 14:00:00
+CTA XK,Biomass  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Fossil Brown coal/Lignite  - Actual Aggregated [MW],83265,25004,30.029424127784782,2021-08-23 00:00:00,2024-06-30 23:00:00
+CTA XK,Fossil Coal-derived gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Fossil Gas  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Fossil Hard coal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Fossil Oil  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Fossil Oil shale  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Fossil Peat  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Geothermal  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Hydro Pumped Storage  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Hydro Run-of-river and poundage  - Actual Aggregated [MW],83265,13964,16.770551852519066,2021-08-23 00:00:00,2023-03-28 13:00:00
+CTA XK,Hydro Water Reservoir  - Actual Aggregated [MW],83265,24,0.02882363538101243,2023-01-30 00:00:00,2023-01-30 23:00:00
+CTA XK,Marine  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Nuclear  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Other  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Other renewable  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Solar  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Waste  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Wind Offshore  - Actual Aggregated [MW],83265,0,0.0,,
+CTA XK,Wind Onshore  - Actual Aggregated [MW],83265,13964,16.770551852519066,2021-08-23 00:00:00,2023-03-28 13:00:00
