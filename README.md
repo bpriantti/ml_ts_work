@@ -46,15 +46,12 @@ From this pool, we select ten major, highly interconnected countries: **Austria,
 To reduce trend and scale effects, we apply two sequential transformations to each of the 50 time series:
 
 **1. Logarithmic differencing**
-
 ```
 Y_t = log(1 + X_t)
-
 ΔY_t = Y_t − Y_{t−1} = log(1 + X_t) − log(1 + X_{t−1})
 ```
 
 **2. Z-score normalization**
-
 ```
 Z_t = (ΔY_t − μ_ΔY) / σ_ΔY
 ```
@@ -103,7 +100,7 @@ For each temporal network, we compute eight complementary network metrics, as su
 The progressive densification and shifting connectivity patterns across snapshots reveal structural changes in the interdependence of energy generation profiles over time. Red edges indicate positive correlations (co-movement), while blue edges indicate negative correlations. Notably, the network structure reorganizes substantially around 2020 and 2022, visually motivating the need for a structural anomaly detection framework.
 
 <div align="center">
-  <img src="./images/network_aggregated_evolution.png" width="100%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
+  <img src="./images/methodology_pipeline_1.png" width="100%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
   <p align="center"><strong>Figure 4. Temporal Evolution of the Correlation Network.</strong></p>
 </div>
 
