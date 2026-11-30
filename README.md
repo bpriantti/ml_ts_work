@@ -153,11 +153,11 @@ Quantitatively, the framework flagged 43 anomalies and matched 24 of the 29 even
 
 ## Findings
 
-- **Effective Structural Detection:** A network-based framework was proposed and successfully detected structural changes in European energy generation networks by applying Matrix Profile to rolling-window correlation topologies.
-- **Significant Event Alignment:** The binary alert signal matched **24 of 29 documented events (83.7% precision)** within a ±2-month tolerance window, capturing major systemic shocks like the COVID-19 pandemic and the Russia-Ukraine energy crisis.
+- **Structural Detection:** A network-based framework was proposed and successfully detected structural changes in European energy generation networks by applying Matrix Profile to rolling-window correlation topologies.
+- **Event Alignment:** The binary alert signal matched **24 of 29 documented events (83.7% precision)** within a ±2-month tolerance window, capturing major systemic shocks like the COVID-19 pandemic and the Russia-Ukraine energy crisis.
 - **Statistical Significance:** When compared against 1000 random baselines, the framework achieved a **z-score of 2.32 (p < 0.05)**, confirming that the temporal alignment between detected anomalies and external events is statistically meaningful rather than a random fluctuation.
 - **Key Metrics:** Density, clustering, and modularity were the most frequently triggered metrics, indicating that systemic stress manifests primarily as network densification and synchronization rather than isolated nodal changes.
-- **Regime Shift Discovery:** The temporal evolution of the topological metrics revealed a pronounced regime shift around 2020, transitioning from a decentralized, nationally oriented grid to a highly synchronized, densely connected network.
+- **Regime Shift:** The temporal evolution of the topological metrics revealed a pronounced regime shift around 2020, transitioning from a decentralized, nationally oriented grid to a highly synchronized, densely connected network.
 
 ## Limitations
 
