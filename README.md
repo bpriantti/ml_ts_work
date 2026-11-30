@@ -161,18 +161,15 @@ Quantitatively, the framework flagged 43 anomalies and matched 24 of the 29 even
 
 ## Limitations
 
-- **Temporal Resolution:** The monthly aggregation inherently smooths out short-term, high-impact events (e.g., sudden infrastructure failures, storms, or daily market fluctuations), which may be invisible to the current framework.
-- **Fixed Hyperparameters:** The window size (\(L=12\)) and correlation threshold (\(\tau=0.6\)) were chosen based on domain knowledge but might not be universally optimal across different energy markets or time periods.
-- **Limited Statistical Power:** The validation is based on a curated dataset of 29 documented events. A larger and more diverse event catalog would provide stronger statistical evidence and reduce the likelihood of random matches.
+- **Fixed Hyperparameters:** The window size (L=12) and correlation threshold (tau=0.6) were chosen based on domain knowledge but might not be universally optimal across different energy markets or time periods..
 - **Correlation vs. Causality:** The framework identifies structural co-movements (correlations) but does not infer the direction of causality. A shock in one country may trigger a structural shift in another, but the current method does not explicitly trace this propagation path.
 
 ## Future Work
 
-- **Hyperparameter Optimization & Validation:** Implement formal optimization protocols (e.g., Bayesian optimization) and a strict train-test split to ensure the anomaly detector generalizes to unseen future disruptions.
+- **Parameter Optimization & Validation:** Implement formal optimization protocols (e.g., Bayesian optimization) and a strict train-test split to ensure the anomaly detector generalizes to unseen future disruptions.
 - **Topological Clustering:** Leverage unsupervised clustering on the structural metrics to define "pre-crisis" and "post-crisis" topological regimes, allowing for the quantification of deviations from a historical baseline.
 - **Contagion and Information Flow:** Extend the framework to model the *contagion effect* across the network. Techniques such as epidemic spreading models (SIR) or dynamic Bayesian networks could trace how a shock in one country/source propagates and identify systemically important nodes.
 - **Daily/Weekly Resolution:** Adapt the rolling-window construction to higher temporal resolutions (daily or weekly) to capture short-term disruptions that are smoothed out by monthly aggregation.
-- **Predictive Modeling:** Integrate Graph Neural Networks (GNNs) to shift the framework from retrospective anomaly detection to forecasting impending structural densification or fragmentation.
 
 ## How to Run
 
