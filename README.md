@@ -209,4 +209,9 @@ poetry install
 #Execute the main script using Poetry:
 poetry run python run.py
 
+```
+
+## Special Thanks
+
+We would like to thank the Institute of Mathematical and Computer Sciences (ICMC-USP) for its academic environment and support. Special thanks to Professor Diego Furtado Silva for his lectures on Machine Learning for Time Series, which provided valuable insights and inspiration for this work."
 
