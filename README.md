@@ -70,7 +70,53 @@ The temporal evolution of the eight topological metrics reveals a pronounced reg
   <p align="center"><strong>Figure 5. Temporal evolution of the topological network metrics.</strong></p>
 </div>
 
-To validate whether these structural changes align with real-world disruptions, we aggregate the anomalies detected by the Matrix Profile into a binary alert signal and cross-reference them with 29 documented events. The alignment between active alert periods and events is substantial, with the framework successfully identifying major systemic disruptions such as the COVID-19 pandemic and the Russia-Ukraine energy crisis.
+To validate whether these structural changes align with real-world disruptions, we aggregate the anomalies detected by the Matrix Profile into a binary alert signal and cross-reference them with 29 documented events. The alignment between active alert periods and events is substantial, with the framework successfully identifying major systemic disruptions such as the COVID-19 pandemic and the Russia-Ukraine energy crisis, show in the table bellow
+
+
+<table style="width:80%; font-size:10px; border-collapse:collapse; line-height:1.2;">
+  <thead>
+    <tr>
+      <th style="padding:3px 5px;">Event Date</th>
+      <th style="padding:3px 5px;">Event</th>
+      <th style="padding:3px 5px;">Category</th>
+      <th style="padding:3px 5px;">Matched</th>
+      <th style="padding:3px 5px;">Anomaly Metrics</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td style="padding:3px 5px;">2015-07-01</td><td style="padding:3px 5px;">Greek Crisis</td><td style="padding:3px 5px;">geopolitics</td><td style="padding:3px 5px;">False</td><td style="padding:3px 5px;">—</td></tr>
+    <tr><td style="padding:3px 5px;">2016-06-01</td><td style="padding:3px 5px;">Brexit</td><td style="padding:3px 5px;">geopolitics</td><td style="padding:3px 5px;">False</td><td style="padding:3px 5px;">—</td></tr>
+    <tr><td style="padding:3px 5px;">2018-07-01</td><td style="padding:3px 5px;">Drought and Heatwave</td><td style="padding:3px 5px;">climate</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">modularity, assortativity, clustering, n_components, max_degree</td></tr>
+    <tr><td style="padding:3px 5px;">2018-09-01</td><td style="padding:3px 5px;">CO2 Crisis</td><td style="padding:3px 5px;">market</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">clustering, n_components, max_degree</td></tr>
+    <tr><td style="padding:3px 5px;">2019-01-01</td><td style="padding:3px 5px;">German Nuclear Phase-out (1)</td><td style="padding:3px 5px;">infrastructure</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">n_components</td></tr>
+    <tr><td style="padding:3px 5px;">2019-06-01</td><td style="padding:3px 5px;">Record Heatwave</td><td style="padding:3px 5px;">climate</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">max_degree, modularity</td></tr>
+    <tr><td style="padding:3px 5px;">2019-06-01</td><td style="padding:3px 5px;">Clean Energy Package</td><td style="padding:3px 5px;">policy</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">max_degree, modularity</td></tr>
+    <tr><td style="padding:3px 5px;">2020-01-01</td><td style="padding:3px 5px;">Brexit Formalized</td><td style="padding:3px 5px;">geopolitics</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">n_components, assortativity, transitivity</td></tr>
+    <tr><td style="padding:3px 5px;">2020-03-01</td><td style="padding:3px 5px;">COVID-19</td><td style="padding:3px 5px;">health</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">assortativity, transitivity</td></tr>
+    <tr><td style="padding:3px 5px;">2020-04-01</td><td style="padding:3px 5px;">Negative Oil Prices</td><td style="padding:3px 5px;">market</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">transitivity, max_degree</td></tr>
+    <tr><td style="padding:3px 5px;">2020-09-01</td><td style="padding:3px 5px;">55% Renewable Energy Target</td><td style="padding:3px 5px;">policy</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">assortativity, density, avg_degree</td></tr>
+    <tr><td style="padding:3px 5px;">2021-01-01</td><td style="padding:3px 5px;">Biden Rejoins the Paris Agreement</td><td style="padding:3px 5px;">geopolitics</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">—</td></tr>
+    <tr><td style="padding:3px 5px;">2021-01-01</td><td style="padding:3px 5px;">German Nuclear Phase-out (2)</td><td style="padding:3px 5px;">infrastructure</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">—</td></tr>
+    <tr><td style="padding:3px 5px;">2021-07-01</td><td style="padding:3px 5px;">Germany/Belgium Floods</td><td style="padding:3px 5px;">climate</td><td style="padding:3px 5px;">False</td><td style="padding:3px 5px;">—</td></tr>
+    <tr><td style="padding:3px 5px;">2021-09-01</td><td style="padding:3px 5px;">Gas Crisis</td><td style="padding:3px 5px;">market</td><td style="padding:3px 5px;">False</td><td style="padding:3px 5px;">—</td></tr>
+    <tr><td style="padding:3px 5px;">2021-10-01</td><td style="padding:3px 5px;">Global Energy Crisis</td><td style="padding:3px 5px;">market</td><td style="padding:3px 5px;">False</td><td style="padding:3px 5px;">—</td></tr>
+    <tr><td style="padding:3px 5px;">2022-02-01</td><td style="padding:3px 5px;">Invasion of Ukraine</td><td style="padding:3px 5px;">geopolitics</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">modularity</td></tr>
+    <tr><td style="padding:3px 5px;">2022-04-01</td><td style="padding:3px 5px;">French Nuclear Power Issues</td><td style="padding:3px 5px;">infrastructure</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">—</td></tr>
+    <tr><td style="padding:3px 5px;">2022-05-01</td><td style="padding:3px 5px;">REPowerEU</td><td style="padding:3px 5px;">policy</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">max_degree</td></tr>
+    <tr><td style="padding:3px 5px;">2022-06-01</td><td style="padding:3px 5px;">Extreme Drought</td><td style="padding:3px 5px;">climate</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">max_degree</td></tr>
+    <tr><td style="padding:3px 5px;">2022-08-01</td><td style="padding:3px 5px;">Gas Prices Reach €300/MWh</td><td style="padding:3px 5px;">market</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">max_degree</td></tr>
+    <tr><td style="padding:3px 5px;">2022-09-01</td><td style="padding:3px 5px;">Nord Stream Sabotage</td><td style="padding:3px 5px;">geopolitics</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">max_degree, transitivity, avg_degree, modularity, clustering, density, assortativity</td></tr>
+    <tr><td style="padding:3px 5px;">2022-12-01</td><td style="padding:3px 5px;">Gas Price Cap</td><td style="padding:3px 5px;">market</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">transitivity, avg_degree, modularity, clustering, density, assortativity, n_components</td></tr>
+    <tr><td style="padding:3px 5px;">2023-04-01</td><td style="padding:3px 5px;">German Nuclear Phase-out (3)</td><td style="padding:3px 5px;">infrastructure</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">transitivity, assortativity, avg_degree, density</td></tr>
+    <tr><td style="padding:3px 5px;">2023-06-01</td><td style="padding:3px 5px;">French Nuclear Recovery</td><td style="padding:3px 5px;">infrastructure</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">transitivity, assortativity, avg_degree, density</td></tr>
+    <tr><td style="padding:3px 5px;">2023-07-01</td><td style="padding:3px 5px;">Hottest July on Record</td><td style="padding:3px 5px;">climate</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">transitivity, assortativity, avg_degree, density</td></tr>
+    <tr><td style="padding:3px 5px;">2023-10-01</td><td style="padding:3px 5px;">Israel-Hamas War</td><td style="padding:3px 5px;">geopolitics</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">transitivity, clustering</td></tr>
+    <tr><td style="padding:3px 5px;">2023-10-01</td><td style="padding:3px 5px;">Electricity Market Reform</td><td style="padding:3px 5px;">policy</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">transitivity, clustering</td></tr>
+    <tr><td style="padding:3px 5px;">2024-01-01</td><td style="padding:3px 5px;">Mild Winter</td><td style="padding:3px 5px;">climate</td><td style="padding:3px 5px;">True</td><td style="padding:3px 5px;">transitivity, clustering, modularity</td></tr>
+  </tbody>
+</table>
+
+to Better Visualization we Transform this table in a Figure Bellow:
 
 <div align="center">
   <img src="./images/result_mp_metrics.png" width="100%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
