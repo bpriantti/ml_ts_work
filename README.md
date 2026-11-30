@@ -42,16 +42,6 @@ From this pool, we select ten major, highly interconnected countries: **Austria,
   <p align="center"><strong>Figure 1. Data Collection and Preprocessing Pipeline.</strong></p>
 </div>
 
-<div align="center">
-  <table style="border: 1px solid black;">
-    <tr>
-      <td style="padding: 0;">
-        <img src="./images/image_cover.jpeg" width="100%" style="display:block;">
-      </td>
-    </tr>
-  </table>
-</div>
-
 ### Time Series Preprocessing
 To reduce trend and scale effects, we apply two sequential transformations to each of the 50 time series:
 
@@ -77,36 +67,13 @@ where μ_ΔY and σ_ΔY denote the mean and standard deviation of the difference
 </div>
 
 
-
-### Temporal Correlation Network Construction
+### Temporal Complex Network Construction Pipeline
 
 <div align="center">
   <img src="./images/image_3.jpeg" width="80%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
   <p align="center"><strong>Figure 3. Temporal Correlation Network Construction.</strong></p>
 </div>
 
-We employ a rolling-window approach with a window length of **L = 12 months** and a step size of one month. Given the 113 monthly observations from February 2015 to June 2024, this produces:
-
-```
-W = T − L + 1 = 113 − 12 + 1 = 102
-```
-
-For each window, pairwise Pearson correlations are computed among the available time series. The resulting correlations form a symmetric matrix:
-
-```
-R^(w) = [r_ij^(w)] ∈ [−1, 1]^(50×50)
-```
-
-We consider the upper triangular elements, yielding 1,225 unique pairwise correlations per window. Each matrix is transformed into a weighted signed graph:
-
-```
-G^(w) = (V, E^(w), W^(w))
-```
-
-An edge (i, j) is included when |r_ij^(w)| ≥ τ, with threshold τ = 0.5. The weight is the original correlation: w_ij^(w) = r_ij^(w).
-
-
-An edge (i, j) is included when |r_ij^(w)| > τ, with threshold τ = 0.6. The weight is the original correlation: w_ij^(w) = r_ij^(w).
 
 ### Network Metrics
 For each temporal network, we compute eight complementary network metrics, as summarized in Table 1.
@@ -131,177 +98,23 @@ For each temporal network, we compute eight complementary network metrics, as su
   </table>
 </div>
 
-### Anomaly Detection via Matrix Profile
-We apply the **Matrix Profile** algorithm to each of the eight metric time series. Subsequences with large distances (discords) represent patterns maximally different from all others. For each metric, we use a subsequence length of **m = 12 months** and retain the **top-k = 3 discords** as candidate anomalies. To prevent overlapping anomalies describing the same event, we enforce an exclusion zone of 6 months. The timestamp of each detected discord is recorded at the endpoint of its subsequence.
 
-### Structural Change Alert Signal (SCAS)
-Whenever an anomaly is detected in any of the metrics, the SCAS is activated (S_t = 1). The signal remains active for the subsequent **two months** (decay window), after which it returns to S_t = 0, unless another anomaly is detected.
+### Network Evolution and Detected Structural Changes
+The progressive densification and shifting connectivity patterns across snapshots reveal structural changes in the interdependence of energy generation profiles over time. Red edges indicate positive correlations (co-movement), while blue edges indicate negative correlations. Notably, the network structure reorganizes substantially around 2020 and 2022, visually motivating the need for a structural anomaly detection framework.
 
 <div align="center">
-  <img src="./images/scas_diagram.png" width="80%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
-  <p align="center"><strong>Figure 4. SCAS diagram.</strong></p>
+  <img src="./images/network_aggregated_evolution.png" width="100%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
+  <p align="center"><strong>Figure 4. Temporal Evolution of the Correlation Network.</strong></p>
 </div>
+
+The temporal evolution of the eight topological metrics reveals a pronounced regime shift around 2020. Density, average degree, and clustering rise sharply, while modularity and the number of connected components decline, indicating a transition to a highly synchronized network.
+
+
 
 ### Validation against Documented Events
 An anomaly is considered a match if it falls within a **two-month tolerance** (± 2 months) of a documented event. We curated a list of 29 events spanning six categories: Geopolitical, Market, Climate, Infrastructure, Policy, and Sanitary.
 
-<div align="center">
-  <p><strong>Table 2. Documented events used for validation, grouped by category.</strong></p>
 
-  <table>
-    <tr>
-      <th>Date</th>
-      <th>Event</th>
-      <th>Category</th>
-    </tr>
-    <tr><td>2016-06</td><td>Brexit</td><td>Geopolitical</td></tr>
-    <tr><td>2018-07</td><td>Drought and heatwave</td><td>Climate</td></tr>
-    <tr><td>2018-09</td><td>CO₂ price crisis</td><td>Market</td></tr>
-    <tr><td>2019-01</td><td>German nuclear phase-out (1)</td><td>Infrastructure</td></tr>
-    <tr><td>2019-06</td><td>Record heatwave</td><td>Climate</td></tr>
-    <tr><td>2019-06</td><td>Clean Energy Package</td><td>Policy</td></tr>
-    <tr><td>2020-01</td><td>Brexit formalized</td><td>Geopolitical</td></tr>
-    <tr><td>2020-03</td><td>COVID-19</td><td>Sanitary</td></tr>
-    <tr><td>2020-04</td><td>Negative oil prices</td><td>Market</td></tr>
-    <tr><td>2020-09</td><td>55% renewable target</td><td>Policy</td></tr>
-    <tr><td>2021-01</td><td>Biden rejoins Paris Agreement</td><td>Geopolitical</td></tr>
-    <tr><td>2021-01</td><td>German nuclear phase-out (2)</td><td>Infrastructure</td></tr>
-    <tr><td>2021-07</td><td>Germany/Belgium floods</td><td>Climate</td></tr>
-    <tr><td>2021-09</td><td>Gas crisis</td><td>Market</td></tr>
-    <tr><td>2021-10</td><td>Global energy crisis</td><td>Market</td></tr>
-    <tr><td>2022-02</td><td>Ukraine invasion</td><td>Geopolitical</td></tr>
-    <tr><td>2022-04</td><td>French nuclear issues</td><td>Infrastructure</td></tr>
-    <tr><td>2022-05</td><td>REPowerEU</td><td>Policy</td></tr>
-    <tr><td>2022-06</td><td>Extreme drought</td><td>Climate</td></tr>
-    <tr><td>2022-08</td><td>Gas at €300/MWh</td><td>Market</td></tr>
-    <tr><td>2022-09</td><td>Nord Stream sabotage</td><td>Geopolitical</td></tr>
-    <tr><td>2022-12</td><td>Gas price cap</td><td>Market</td></tr>
-    <tr><td>2023-04</td><td>German nuclear phase-out (3)</td><td>Infrastructure</td></tr>
-    <tr><td>2023-06</td><td>French nuclear recovery</td><td>Infrastructure</td></tr>
-    <tr><td>2023-07</td><td>Hottest July on record</td><td>Climate</td></tr>
-    <tr><td>2023-10</td><td>Israel-Hamas war</td><td>Geopolitical</td></tr>
-    <tr><td>2023-10</td><td>Electricity market reform</td><td>Policy</td></tr>
-    <tr><td>2024-01</td><td>Mild winter</td><td>Climate</td></tr>
-  </table>
-</div>
 
-## Results
 
-### Time Series Preprocessing
-The top panel shows the raw time series (in TWh), highlighting heterogeneous scales and outliers. The bottom panel presents the standardized time series via z-score normalization.
 
-<div align="center">
-  <img src="./images/raw_vs_standardized.png" width="100%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
-  <p align="center"><strong>Figure 5. Time Series Preprocessing.</strong></p>
-</div>
-
-### Evolution of Network
-The progressive densification and shifting connectivity patterns across snapshots reveal structural changes in the interdependence of energy generation profiles over time. Red edges indicate positive correlations (co-movement), while blue edges indicate negative correlations.
-
-<div align="center">
-  <img src="./images/evolution_of_network.png" width="100%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
-  <p align="center"><strong>Figure 6. Evolution of Network.</strong></p>
-</div>
-
-### Temporal Network Metrics
-The temporal evolution of the eight topological metrics reveals a pronounced regime shift around 2020. Density, average degree, and clustering rise sharply, while modularity and the number of connected components decline, indicating a transition to a highly synchronized network. The co-occurrence of anomalies across multiple metrics suggests periods of structural reconfiguration.
-
-<div align="center">
-  <img src="./images/network_metrics_time_series.png" width="80%" style="margin-left: auto; margin-right: auto; display:block; border: 1px solid black;">
-  <p align="center"><strong>Figure 7. Temporal Network Metrics.</strong></p>
-</div>
-
-### Event-Discord Match & Statistical Validation
-Table 3 summarizes the alignment between the 29 documented events and the detected anomalies. The framework flagged 43 anomalies and successfully matched 24 of the 29 events (83.7% precision).
-
-<div align="center">
-  <p><strong>Table 3. Alignment between documented events and detected discords.</strong></p>
-
-  <table>
-    <tr>
-      <th>Event Date</th>
-      <th>Event</th>
-      <th>Category</th>
-      <th>Matched</th>
-    </tr>
-    <tr><td>2016-06</td><td>Brexit</td><td>Geopolitics</td><td>False</td></tr>
-    <tr><td>2018-07</td><td>Drought and Heatwave</td><td>Climate</td><td>True</td></tr>
-    <tr><td>2018-09</td><td>CO2 Crisis</td><td>Market</td><td>True</td></tr>
-    <tr><td>2019-01</td><td>German Nuclear Phase-out (1)</td><td>Infrastructure</td><td>True</td></tr>
-    <tr><td>2019-06</td><td>Record Heatwave</td><td>Climate</td><td>True</td></tr>
-    <tr><td>2019-06</td><td>Clean Energy Package</td><td>Policy</td><td>True</td></tr>
-    <tr><td>2020-01</td><td>Brexit Formalized</td><td>Geopolitics</td><td>True</td></tr>
-    <tr><td>2020-03</td><td>COVID-19</td><td>Health</td><td>True</td></tr>
-    <tr><td>2020-04</td><td>Negative Oil Prices</td><td>Market</td><td>True</td></tr>
-    <tr><td>2020-09</td><td>55% Renewable Energy Target</td><td>Policy</td><td>True</td></tr>
-    <tr><td>2021-01</td><td>Biden Rejoins the Paris Agreement</td><td>Geopolitics</td><td>True</td></tr>
-    <tr><td>2021-01</td><td>German Nuclear Phase-out (2)</td><td>Infrastructure</td><td>True</td></tr>
-    <tr><td>2021-07</td><td>Germany/Belgium Floods</td><td>Climate</td><td>True</td></tr>
-    <tr><td>2021-09</td><td>Gas Crisis</td><td>Market</td><td>False</td></tr>
-    <tr><td>2021-10</td><td>Global Energy Crisis</td><td>Market</td><td>True</td></tr>
-    <tr><td>2022-02</td><td>Invasion of Ukraine</td><td>Geopolitics</td><td>True</td></tr>
-    <tr><td>2022-04</td><td>French Nuclear Power Issues</td><td>Infrastructure</td><td>True</td></tr>
-    <tr><td>2022-05</td><td>REPowerEU</td><td>Policy</td><td>True</td></tr>
-    <tr><td>2022-06</td><td>Extreme Drought</td><td>Climate</td><td>True</td></tr>
-    <tr><td>2022-08</td><td>Gas Prices Reach €300/MWh</td><td>Market</td><td>True</td></tr>
-    <tr><td>2022-09</td><td>Nord Stream Sabotage</td><td>Geopolitics</td><td>True</td></tr>
-    <tr><td>2022-12</td><td>Gas Price Cap</td><td>Market</td><td>False</td></tr>
-    <tr><td>2023-04</td><td>German Nuclear Phase-out (3)</td><td>Infrastructure</td><td>False</td></tr>
-    <tr><td>2023-06</td><td>French Nuclear Recovery</td><td>Infrastructure</td><td>True</td></tr>
-    <tr><td>2023-07</td><td>Hottest July on Record</td><td>Climate</td><td>True</td></tr>
-    <tr><td>2023-10</td><td>Israel-Hamas War</td><td>Geopolitics</td><td>True</td></tr>
-    <tr><td>2023-10</td><td>Electricity Market Reform</td><td>Policy</td><td>True</td></tr>
-    <tr><td>2024-01</td><td>Mild Winter</td><td>Climate</td><td>True</td></tr>
-  </table>
-</div>
-
-#### Random Baseline Comparison
-To evaluate whether the observed match rate could be attributed to chance, we generated **1000 random baselines** by sampling the same number of timestamps as the detected anomalies from the entire timeline. The random baseline yielded a mean precision of 71.4% with a standard deviation of 5.3%. This results in a **z-score of 2.32**, which is statistically significant at the 95% confidence level (z > 1.96).
-
-<div align="center">
-  <p><strong>Table 4. Match rate against random baseline (tolerance window of ±2 months).</strong></p>
-
-  <table>
-    <tr>
-      <th>Method</th>
-      <th>Match Rate</th>
-    </tr>
-    <tr><td>Event-based matching (SCAS)</td><td>83.7% (24/29)</td></tr>
-    <tr><td>Random baseline (1000 iterations)</td><td>71.4% ± 5.3%</td></tr>
-    <tr><td>Gain</td><td>+12.3 pp</td></tr>
-    <tr><td>z-score</td><td>2.32</td></tr>
-  </table>
-</div>
-
-## Discussion
-The results demonstrate that the proposed framework successfully identifies structural anomalies in the European energy generation network, achieving a statistically significant match rate against documented real-world events (z = 2.32, p < 0.05). More importantly, the temporal evolution of the topological metrics reveals a clear physical narrative: the European grid shifted from a decentralized, nationally oriented structure (2016–2019) to a highly synchronized, densely connected network (2020–2024). 
-
-This structural densification reflects the shared shocks experienced by the continent, such as the COVID-19 demand drop and the Russia-Ukraine energy crisis. Unlike traditional point-based anomaly detectors that flag extreme generation volumes (e.g., a sudden drop in French nuclear output), the Matrix Profile identifies discordant structural patterns. This allows the framework to capture the systemic reconfiguration of the grid rather than just a single country's generation spike.
-
-### Findings
-- A network-based framework (SCAS) was proposed to detect structural changes in European energy generation networks.
-- The rolling-window correlation network combined with Matrix Profile successfully identified anomalous temporal patterns.
-- The SCAS matched **24 of 29 documented events (83.7%)** within a two-month tolerance window.
-- Density, clustering, and modularity were the most relevant metrics for detecting changes.
-- The random baseline comparison (71.4% ± 5.3%) shows a statistically significant **z-score of 2.32**, confirming that the results are meaningful and not random fluctuations.
-- The co-occurrence of anomalies across multiple metrics around 2020 and 2022 suggests periods of systemic stress and structural reconfiguration.
-
-### Limitations and Future Work
-- **Limitations:** The monthly temporal resolution may smooth out short-term, high-impact events, and the fixed hyperparameters (window size and correlation threshold) might not be universally optimal.
-- **Future Work:**
-  - Implementing formal hyperparameter optimization and a strict train-test split to ensure generalization.
-  - Applying unsupervised clustering of network states to define "pre-crisis" and "post-crisis" topological regimes.
-  - Modeling the **contagion effect** across the network using techniques such as epidemic spreading models (SIR) or dynamic Bayesian networks.
-  - Adapting the framework to daily/weekly resolution and integrating Graph Neural Networks (GNNs) for predictive modeling.
-
-## References
-1. Trebbien, J., et al. (2024). *Patterns of European energy generation and consumption*. Nature Communications.
-2. Rydin, Y., et al. (2022). *Complexity and resilience of European energy systems*. Energy Policy.
-3. Baek, Y., et al. (2025). *Detecting non-stationarity in energy time series*. Applied Energy.
-4. Han, J., et al. (2022). *Complex network analysis of energy systems: A review*. Renewable and Sustainable Energy Reviews.
-5. Yeh, C. C. M., et al. (2016). *Matrix Profile I: All Pairs Similarity Joins for Time Series*. IEEE ICDM.
-6. Shao, Z., et al. (2025). *Real-E: A benchmark dataset for European energy systems*. Scientific Data.
-7. Wasserman, S., & Faust, K. (1994). *Social Network Analysis: Methods and Applications*. Cambridge University Press.
-8. Watts, D. J., & Strogatz, S. H. (1998). *Collective dynamics of 'small-world' networks*. Nature.
-9. Newman, M. E. J. (2004). *Fast algorithm for detecting community structure in networks*. Physical Review E.
-10. Newman, M. E. J. (2002). *Assortative mixing in networks*. Physical Review Letters.
